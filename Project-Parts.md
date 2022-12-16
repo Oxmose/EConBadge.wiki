@@ -1,5 +1,3 @@
-# Parts list
-
 *This file gathers the different parts planned to be used in this project project.*
 
 ## Current Envisioned Parts
