@@ -19,6 +19,7 @@
 
 ## User Experience
 - NFC badge on the back / side of casing
+- LED display errro state if any: 1 blink (code 1), 2 blinks (code 2) etc.
 
 ## Long Term Support
 - Updatable firmware
